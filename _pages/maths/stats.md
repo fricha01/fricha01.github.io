@@ -30,7 +30,7 @@ sidebar:
 <div style="margin-bottom:30px;">
 </div>
 
-[<i class="fa-solid fa-file-pdf"></i>Statistiques](../../assets/cours/maths/stats/xxx.pdf){: .pdf-link}
+[<i class="fa-solid fa-file-pdf"></i>Statistiques](../../assets/cours/maths/stats/stats.pdf){: .pdf-link}
 
 ## Travaux Dirigés
 
